@@ -148,7 +148,7 @@
     // Smooth horizon distance fog
     float dist = length(v_worldPos.xz - u_camPos.xz);
     float fog = 1.0 - exp(-dist * dist * 0.0042);
-    vec3 fogCol = vec3(0.02, 0.032, 0.068);
+    vec3 fogCol = vec3(0.016, 0.008, 0.032);
     col = mix(col, fogCol, clamp(fog, 0.0, 1.0));
 
     outColor = vec4(col, 1.0);
@@ -384,16 +384,16 @@
   }, { passive: true });
 
   const pal1 = [
-    [0.14, 0.68, 0.98], // Ocean Cyan
-    [0.45, 0.42, 0.98], // Violet Indigo
-    [0.95, 0.66, 0.18], // Warm Gold
-    [0.16, 0.84, 0.62], // Emerald
+    [0.91, 0.27, 0.96], // Belvo Neon Magenta
+    [0.66, 0.33, 0.97], // Electric Violet
+    [0.96, 0.45, 0.71], // Fuchsia Rose
+    [0.75, 0.15, 0.83], // Deep Orchid
   ];
   const pal2 = [
-    [0.42, 0.32, 0.95],
-    [0.18, 0.78, 0.92],
-    [0.88, 0.34, 0.56],
-    [0.24, 0.62, 0.98],
+    [0.48, 0.12, 0.82],
+    [0.91, 0.27, 0.96],
+    [0.58, 0.20, 0.92],
+    [0.94, 0.38, 0.78],
   ];
 
   function lerpColor(pal, t) {
@@ -435,7 +435,7 @@
     const c1 = lerpColor(pal1, scrollVal);
     const c2 = lerpColor(pal2, scrollVal);
 
-    gl.clearColor(0.02, 0.032, 0.068, 1.0);
+    gl.clearColor(0.016, 0.008, 0.032, 1.0);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
 
     const aspect = canvas.width / Math.max(1, canvas.height);

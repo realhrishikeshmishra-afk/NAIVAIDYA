@@ -1,15 +1,15 @@
 :root {
-  --bg-deep: #050811;
-  --glass-bg: rgba(13, 19, 34, 0.56);
-  --glass-bg-hover: rgba(18, 27, 48, 0.72);
-  --glass-border: rgba(255, 255, 255, 0.11);
-  --glass-border-strong: rgba(255, 255, 255, 0.22);
-  --text-main: #f1f5f9;
-  --text-muted: #94a3b8;
-  --accent-cyan: #38bdf8;
-  --accent-indigo: #818cf8;
-  --accent-gold: #fbbf24;
-  --accent-emerald: #34d399;
+  --bg-deep: #040208;
+  --glass-bg: rgba(16, 8, 26, 0.68);
+  --glass-bg-hover: rgba(24, 12, 38, 0.84);
+  --glass-border: rgba(232, 69, 245, 0.16);
+  --glass-border-strong: rgba(232, 69, 245, 0.34);
+  --text-main: #ffffff;
+  --text-muted: #b8a9c9;
+  --accent-cyan: #e845f5;
+  --accent-indigo: #a855f7;
+  --accent-gold: #f472b6;
+  --accent-emerald: #c084fc;
   --radius-lg: 20px;
   --radius-md: 14px;
 }
@@ -52,9 +52,11 @@ body {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background:
-    radial-gradient(circle at 50% 25%, transparent 25%, rgba(4, 7, 15, 0.52) 100%),
-    linear-gradient(180deg, rgba(5, 8, 17, 0.35) 0%, rgba(5, 8, 17, 0.15) 45%, rgba(5, 8, 17, 0.75) 100%);
+  background-image:
+    radial-gradient(rgba(232, 69, 245, 0.14) 1px, transparent 1px),
+    radial-gradient(circle at 50% 25%, transparent 25%, rgba(3, 1, 7, 0.65) 100%),
+    linear-gradient(180deg, rgba(4, 2, 8, 0.4) 0%, rgba(4, 2, 8, 0.12) 45%, rgba(4, 2, 8, 0.82) 100%);
+  background-size: 26px 26px, 100% 100%, 100% 100%;
 }
 
 /* Topbar */
@@ -73,12 +75,12 @@ body {
   justify-content: space-between;
   gap: 16px;
   padding: 10px 18px;
-  background: rgba(10, 15, 28, 0.64);
+  background: rgba(9, 4, 16, 0.76);
   backdrop-filter: blur(22px) saturate(150%);
   -webkit-backdrop-filter: blur(22px) saturate(150%);
   border: 1px solid var(--glass-border);
   border-radius: 999px;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 .brand {
@@ -99,17 +101,18 @@ body {
   font-weight: 600;
 }
 
-.brand-orb {
-  width: 14px;
-  height: 14px;
+.brand-logo {
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #e0f2fe, #38bdf8 55%, #1d4ed8);
-  box-shadow: 0 0 16px rgba(56, 189, 248, 0.8);
+  object-fit: cover;
+  border: 1.5px solid rgba(232, 69, 245, 0.65);
+  box-shadow: 0 0 16px rgba(232, 69, 245, 0.45);
 }
 
-.brand-orb.small {
-  width: 10px;
-  height: 10px;
+.brand-logo.small {
+  width: 26px;
+  height: 26px;
 }
 
 .nav-links {
@@ -214,9 +217,9 @@ main {
   gap: 8px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: rgba(56, 189, 248, 0.1);
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  color: #7dd3fc;
+  background: rgba(232, 69, 245, 0.12);
+  border: 1px solid rgba(232, 69, 245, 0.35);
+  color: #f5b8ff;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
@@ -241,7 +244,7 @@ main {
 }
 
 .gradient-text {
-  background: linear-gradient(120deg, #e0f2fe 0%, #38bdf8 40%, #818cf8 75%, #34d399 100%);
+  background: linear-gradient(120deg, #ffffff 0%, #f5b8ff 35%, #e845f5 68%, #9333ea 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -278,14 +281,14 @@ main {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  background: linear-gradient(135deg, #d946ef, #7e22ce);
   color: #ffffff;
-  box-shadow: 0 10px 28px rgba(14, 165, 233, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  box-shadow: 0 10px 28px rgba(217, 70, 239, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 36px rgba(56, 189, 248, 0.48);
+  box-shadow: 0 14px 36px rgba(232, 69, 245, 0.55);
 }
 
 .btn-glass {
@@ -424,9 +427,9 @@ main {
 }
 
 .filter-tab.active {
-  background: rgba(56, 189, 248, 0.2);
-  color: #e0f2fe;
-  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.4);
+  background: rgba(232, 69, 245, 0.22);
+  color: #fce7ff;
+  box-shadow: inset 0 0 0 1px rgba(232, 69, 245, 0.45);
 }
 
 /* Suite Sections */
@@ -495,7 +498,7 @@ main {
   gap: 16px;
   padding: 24px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(155deg, rgba(19, 28, 50, 0.84) 0%, rgba(9, 14, 27, 0.88) 100%);
+  background: linear-gradient(155deg, rgba(22, 10, 34, 0.86) 0%, rgba(7, 3, 13, 0.90) 100%);
   border: 1px solid var(--glass-border);
   box-shadow:
     0 24px 48px rgba(0, 0, 0, 0.48),
